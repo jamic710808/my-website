@@ -1,0 +1,28 @@
+schema: spec-driven
+
+# Project context — AI 生成構件時的背景知識
+context: |
+  專案：個人品牌站（Personal Website）
+  技術棧：React 19 + Vite 7 + TypeScript + Tailwind CSS v4
+  部署：GitHub Pages，base path 為 /my-website/
+  設計風格：科技感，動態粒子風，支持亮/暗切換
+  效能：首屏載入 < 2 秒，所有圖片使用 lazy loading
+
+# 特殊構件規則
+rules:
+  proposal:
+    - 必須明確寫出 out-of-scope（不做什麼）
+    - 必須評估對現有功能的影響
+
+  specs:
+    - 使用 Given/When/Then 格式描述互動行為
+    - 每個 spec 必須包含至少一個邊界/異常場景
+
+  tasks:
+    - 每個任務粒度不超過 30 分鐘
+    - 按 Phase 分組，每個 Phase 結束後等待我確認
+
+# 語言設定
+Languages: |
+  Generate all artifacts in Traditional Chinese.
+  Use English for code-related terms.
