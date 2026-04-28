@@ -1,4 +1,4 @@
-import { Project } from '../components/ProjectCard'
+import type { Project } from '../components/ProjectCard'
 
 export const projects: Project[] = [
   {
